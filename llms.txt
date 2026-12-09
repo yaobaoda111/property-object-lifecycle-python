@@ -1,0 +1,19 @@
+# property-object-lifecycle-python
+
+> Python service for expiring property-management objects with a lifecycle policy and scheduled sweep.
+
+## What this repository proves
+
+User outcome: A compact Python service that makes retention decisions explicit and provisions the matching storage and scheduled enforcement policy.
+Use case: property-object-ttl
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.bucket.set_lifecycle`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.set_lifecycle, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_property_lifecycle.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
